@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Media Queries</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    header {
+        background: #4CAF50;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .container {
+        display: flex;
+        padding: 20px;
+    }
+
+    .sidebar {
+        width: 30%;
+        background: #f0f0f0;
+        padding: 20px;
+    }
+
+    .content {
+        width: 70%;
+        padding: 20px;
+    }
+
+    @media (max-width: 768px) {
+        .container {
+            flex-direction: column;
+        }
+        .sidebar, .content {
+            width: 100%;
+        }
+    }
+
+    @media (max-width: 480px) {
+        header {
+            font-size: 18px;
+            padding: 15px;
+        }
+        body {
+            font-size: 14px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Manda's media querrie
+    </h1>
+</header>
+
+<div class="container">
+    <div class="sidebar">
+        <h2>Sidebar</h2>
+        <p>This is the sidebar content.</p>
+    </div>
+
+    <div class="content">
+        <h2>Main Content</h2>
+        <p>This section adjusts based on screen size using media queries.</p>
+    </div>
+</div>
+
+</body>
+</html>
